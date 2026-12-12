@@ -15,6 +15,14 @@ ShopLedger is a small Express application for retail and wholesale billing, inve
 - Customer accounts, khata balances, settlements, and reports
 - JSON-file persistence for local development
 
+## Screenshots
+
+The POS view shows a product with one sellable unit remaining. The audit view shows the GST reconciliation after the fix; customer names are hidden in the screenshot.
+
+![ShopLedger POS with one unit of A2 Gir Cow Ghee available](screenshots/shopledger-pos.jpg)
+
+![GST audit showing all eight active invoices balanced](screenshots/gst-audit.jpg)
+
 ## Project layout
 
 - `server.js` — Express application and route registration
